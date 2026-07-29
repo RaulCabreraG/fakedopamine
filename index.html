@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fake Dopamine — Todo el subidón. Cero cargos en tu cuenta.</title>
+<meta name="description" content="App de entretenimiento que simula compras, cajas sorpresa y redes sociales. No cobra nada: lleva la cuenta del dinero que NO te has gastado.">
+<link rel="icon" href="img/icon.png">
+<style>
+  :root {
+    --bg: #0B0B12;
+    --surface: #16161F;
+    --surface-high: #1F1F2C;
+    --hot: #FF2E93;
+    --primary: #7C5CFF;
+    --success: #00E5A0;
+    --text: #F2F2F7;
+    --dim: #8E8EA8;
+    --faint: #5B5B72;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+  a { color: var(--hot); }
+
+  header { padding: 72px 0 56px; text-align: center; }
+  header img.icon {
+    width: 96px; height: 96px; border-radius: 24px; display: block; margin: 0 auto 24px;
+  }
+  h1 {
+    font-size: clamp(40px, 9vw, 68px);
+    line-height: 0.98; letter-spacing: -2.5px; font-weight: 900; margin: 0;
+    background: linear-gradient(90deg, var(--hot), var(--primary));
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .tagline { color: var(--dim); font-size: clamp(16px, 2.6vw, 20px); margin: 16px 0 0; }
+
+  .hero-claim {
+    margin: 40px auto 0; max-width: 620px;
+    border: 1px solid rgba(0, 229, 160, 0.28); border-radius: 20px;
+    background: var(--surface); padding: 28px 24px;
+  }
+  .hero-claim .big {
+    font-size: clamp(30px, 6vw, 42px); font-weight: 900;
+    color: var(--success); letter-spacing: -1.5px; line-height: 1.1;
+  }
+  .hero-claim p { margin: 6px 0 0; color: var(--dim); font-size: 15px; }
+
+  section { padding: 56px 0; border-top: 1px solid var(--surface-high); }
+  h2 { font-size: clamp(24px, 4vw, 32px); font-weight: 900; letter-spacing: -1px; margin: 0 0 10px; }
+  h2 + .sub { color: var(--dim); margin: 0 0 32px; }
+
+  .modules { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  .module {
+    background: var(--surface); border-radius: 18px; padding: 20px;
+  }
+  .module h3 { margin: 0 0 6px; font-size: 17px; font-weight: 800; }
+  .module p { margin: 0; color: var(--dim); font-size: 14px; }
+
+  .shots { display: flex; gap: 18px; overflow-x: auto; padding: 4px 0 12px; }
+  .shots img {
+    width: 210px; flex: 0 0 auto; border-radius: 16px;
+    border: 1px solid var(--surface-high);
+  }
+
+  .truth { background: var(--surface); border-radius: 18px; padding: 24px; }
+  .truth ul { margin: 0; padding-left: 22px; }
+  .truth li { margin-bottom: 8px; color: var(--dim); }
+  .truth li strong { color: var(--text); }
+
+  .note {
+    margin-top: 20px; padding: 16px 18px; border-radius: 14px;
+    background: var(--surface-high); color: var(--dim); font-size: 13.5px;
+  }
+
+  footer {
+    padding: 44px 0 64px; border-top: 1px solid var(--surface-high);
+    color: var(--faint); font-size: 13.5px; text-align: center;
+  }
+  footer a { color: var(--dim); }
+  .pill {
+    display: inline-block; margin-top: 24px; padding: 12px 22px; border-radius: 999px;
+    background: var(--surface-high); color: var(--dim); font-size: 14px; font-weight: 700;
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <header>
+    <img class="icon" src="img/icon.png" alt="Icono de Fake Dopamine">
+    <h1>Fake<br>Dopamine</h1>
+    <p class="tagline">Todo el subidón. Cero cargos en tu cuenta.</p>
+
+    <div class="hero-claim">
+      <div class="big">El dinero que no te gastas</div>
+      <p>Compra, abre cajas y hazte viral sin pagar nada. La app lleva la cuenta
+         de todo lo que <em>habrías</em> gastado y te la enseña nada más abrirla.
+         Es la única cifra real de todas.</p>
+    </div>
+
+    <span class="pill">Muy pronto en Google Play</span>
+  </header>
+
+  <section>
+    <h2>Cinco formas de no gastar</h2>
+    <p class="sub">Todo simulado. Nada se cobra.</p>
+
+    <div class="modules">
+      <div class="module">
+        <h3>🛍️ Compras</h3>
+        <p>Catálogo infinito, ofertas y «solo quedan 3». Carrito, caja y pedidos
+           con seguimiento en tiempo real.</p>
+      </div>
+      <div class="module">
+        <h3>📦 Cajas sorpresa</h3>
+        <p>Ábrelas y llévate lo que salga, de común a legendaria. Las
+           probabilidades están siempre a la vista.</p>
+      </div>
+      <div class="module">
+        <h3>📱 Scroll infinito</h3>
+        <p>Un feed vertical de vídeos y fotos que no termina nunca.
+           Literalmente.</p>
+      </div>
+      <div class="module">
+        <h3>❤️ Likes y seguidores</h3>
+        <p>Publica y mira cómo los «me gusta» van llegando poco a poco, durante
+           horas.</p>
+      </div>
+      <div class="module">
+        <h3>🏅 Subir de nivel</h3>
+        <p>Barras de XP que siempre se llenan y rangos que siempre suben.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Cómo se ve</h2>
+    <p class="sub">Capturas reales de la app.</p>
+    <div class="shots">
+      <img src="img/inicio.png" alt="Pantalla de inicio con el dinero no gastado">
+      <img src="img/ahorro.png" alt="Detalle del ahorro y logros">
+      <img src="img/cajas.png" alt="Cajas sorpresa con sus probabilidades">
+      <img src="img/feed.jpg" alt="Feed vertical de vídeos y fotos">
+    </div>
+  </section>
+
+  <section>
+    <h2>Lo que esta app no hace</h2>
+    <p class="sub">Por si el nombre no lo deja claro.</p>
+
+    <div class="truth">
+      <ul>
+        <li><strong>No te cobra nada.</strong> No existe ninguna pasarela de pago
+            para las compras simuladas.</li>
+        <li><strong>No te pide registro</strong> ni cuenta de usuario.</li>
+        <li><strong>No manda tus datos a ningún servidor.</strong> Todo se queda
+            guardado en tu móvil.</li>
+        <li><strong>No lleva publicidad</strong> ni herramientas de seguimiento.</li>
+        <li><strong>No necesita tu tarjeta real.</strong> No uses una: vale
+            cualquier número inventado.</li>
+      </ul>
+
+      <div class="note">
+        <strong>Compras opcionales y enlaces de afiliado.</strong> La app es
+        gratis. Existe una compra opcional («Pro», pago único) que desbloquea los
+        logros de ahorro, y un bote de propinas que no desbloquea nada. Además, en
+        algunas fichas de producto puede aparecer un enlace para buscar ese
+        producto en una tienda real: es un enlace de afiliado y, si compras algo
+        por ahí, la app se lleva una comisión sin que a ti te cueste más.
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Las imágenes de producto y los vídeos y fotos del feed provienen de
+       catálogos públicos de demostración (DummyJSON, Pexels, Picsum).</p>
+    <p><a href="privacidad.html">Política de privacidad</a></p>
+  </footer>
+
+</div>
+
+</body>
+</html>
